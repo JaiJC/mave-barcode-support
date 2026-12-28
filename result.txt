@@ -1,0 +1,47 @@
+HEADLINE: In the LDLR promoter of the saturation mutagenesis resource, a variant's effect agrees between replicates at mean Spearman 0.63 overall, but that rises from 0.33 for variants carried by a single barcode to 0.94 for those carried by 32 or more, and across the 21 deposited elements the median barcode support per variant ranges from 1 to 725, so barcode count decides how much of this gold-standard label is signal.
+
+LDLR promoter, barcodes in the deposited map: 96145
+Single-substitution variants measured in all three replicates: 911
+Median barcodes per variant, worst replicate: 10
+
+Replicate agreement for the variant effect, Spearman
+  replicate 1 against 2, all variants: 0.63
+  replicate 1 against 3, all variants: 0.62
+  replicate 2 against 3, all variants: 0.65
+
+Agreement by how many barcodes carry the variant
+  barcodes            n mean rho
+  1 to 1             71     0.33
+  2 to 3            160     0.48
+  4 to 7            175     0.55
+  8 to 15           184     0.72
+  16 to 31          212     0.80
+  32 or more        109     0.94
+
+First bin reaching mean replicate rho 0.50: 4 or more barcodes
+Share of LDLR variants at or above that: 75%
+
+Barcode support across all 21 deposited elements, from the assignment maps alone
+  element           variants  barcodes  median bc
+  BCL11A                 119    263000          1
+  F9                     890    134665         31
+  FOXE1                 1775    148459         15
+  GP1BB                 1157    485856         90
+  HBB                    564   2010638        725
+  HBG1                   824    150499         42
+  HNF4A                  857    555705        142
+  IRF4                  1356    342770         48
+  IRF6                  1441     33174          4
+  LDLR                   939     96145         17
+  MSMB                  1781    738972         83
+  MYCrs11986220         1268    541564          7
+  MYCrs6983267          1625     70234          7
+  PKLR                  1379    119675         18
+  RET                   1773    257630         25
+  SORT1                 1537     45509          5
+  TCF7L2                1669    120996         14
+  TERT                   775    276048         43
+  UC88                  1607     87948          8
+  ZFAND3                1664    183352         11
+  ZRS                   1457    850422        107
+  total                26457
